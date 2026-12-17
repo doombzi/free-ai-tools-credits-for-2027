@@ -1,4 +1,4 @@
-# Awesome Free AI Credits 2027
+# Free AI Tools Credits 2027
 
 Free AI subscriptions, compute credits, and API keys, verified against official pages on December 18, 2026 — terms change, so check before signing up.
 
