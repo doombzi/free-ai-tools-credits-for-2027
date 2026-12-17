@@ -29,7 +29,7 @@ Detail verifikasi per item ada di [RESEARCH.md](RESEARCH.md).
 ### 2. Google AI untuk mahasiswa — ⚠️ di Indonesia AI Plus, bukan Pro
 - **Dapat:** halaman Indonesia menawarkan **Google AI Plus gratis 1 tahun**; AI Pro + YouTube Premium hanya diskon hingga 70%. Klaim "AI Pro gratis 12 bulan" berlaku di halaman AS.
 - **Syarat:** mahasiswa penuh waktu institusi terakreditasi, akun Google pribadi, verifikasi **SheerID**, profil Google Payments valid. Verifikasi ulang tiap tahun, maks 4 tahun.
-- **Jebakan:** setelah masa gratis bisa auto-renew berbayar — pasang pengingat buat batalkan.
+- **Catatan:** setelah masa gratis bisa auto-renew berbayar — pasang pengingat buat batalkan.
 - 🔗 https://one.google.com/intl/id_id/about/google-ai-plans/
 
 ### 3. X Ultra / Grok 1 tahun — Campus Lead ⚠️
@@ -63,18 +63,18 @@ Detail verifikasi per item ada di [RESEARCH.md](RESEARCH.md).
 ### 8. OVHcloud $200 (Asia) ⚠️
 - **Dapat:** $200 proyek Public Cloud pertama, bisa untuk AI Endpoints/API. Bukan free tier API terpisah.
 - **Syarat:** belum pernah membuat proyek Public Cloud, metode pembayaran valid, aktifkan voucher saat buat proyek pertama.
-- **Jebakan:** berlaku cuma **1 bulan**; setelah habis pemakaian ditagih otomatis.
+- **Masa berlaku:** cuma **1 bulan**; setelah habis pemakaian ditagih otomatis.
 - 🔗 https://www.ovhcloud.com/asia/lp/find-your-gpu/
 
 ### 9. AMD $100 kredit GPU ✅ lewat review
 - **Dapat:** $100 AMD Developer Cloud, GPU Instinct MI300X ±50 jam.
 - **Syarat:** gabung AMD AI Developer Program, lengkapi profil, ajukan Request Cloud Credits (afiliasi, tujuan, profil GitHub/LinkedIn). Review 2–3 hari kerja.
-- **Jebakan:** berlaku **30 hari** sejak diterbitkan; instance mati tapi belum dihancurkan tetap makan kredit.
+- **Masa berlaku:** **30 hari** sejak diterbitkan; instance mati tapi belum dihancurkan tetap makan kredit.
 - 🔗 https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html
 
 ### 10. You.com $100 kredit API ✅
 - **Dapat:** $10 saat signup + $90 setelah verifikasi akun, tanpa kartu. Setara ±20.000 pencarian di tarif $5/1.000. Ada profil MCP gratis 100 query/hari.
-- **Jebakan:** berlaku **60 hari**, tidak diperbarui otomatis.
+- **Masa berlaku:** **60 hari**, tidak diperbarui otomatis.
 - 🔗 https://about.you.com/pricing
 
 ### 11. Codex $100 — mahasiswa AS/Kanada ❌
@@ -152,12 +152,6 @@ Dari pengalaman langsung Desember 2026, bukan klaim marketing.
 - **AceCloud** — iklan ±$200, tapi kredit gratis kemungkinan cuma **7 hari** + KYC (Sumsub luar India). Siapkan rencana seminggu sebelum KYC.
 - **box.simular.ai** — 5.000 kredit = ±25 jam bangun di 4 vCPU/8 GB, berlaku 90 hari, dihapus setelah 14 hari idle. Sengaja belum diklaim biar jamnya belum jalan.
 
-### Jebakan praktis
-1. **Jam kedaluwarsa mulai saat klaim** (7–60 hari untuk AceCloud/AMD/OVHcloud/You.com) — klaim saat rencana pakai sudah siap.
-2. **Hancurkan VM/GPU saat idle** — instance mati belum tentu berhenti menagih.
-3. **Endpoint gratis kena rate limit** — bangun fallback antarpenyedia.
-4. **Jangan deposit demi kupon** yang belum terkonfirmasi.
-5. **Angka akun pribadi bisa beda dari pricing publik** — untuk publik tulis angka resmi.
 
 ---
 

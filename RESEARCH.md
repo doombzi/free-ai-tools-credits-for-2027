@@ -202,12 +202,6 @@ Bagian ini dari pengalaman langsung (Desember 2026), bukan klaim marketing. Tida
 - **AceCloud** — iklan ±$200 kredit, tapi kredit gratis kemungkinan hanya berlaku **7 hari** dan ada KYC (Sumsub untuk luar India). Belum ada akun/kredit terverifikasi. Kalau mau ambil, siapkan rencana pemakaian seminggu itu sebelum KYC.
 - **box.simular.ai** — 5.000 kredit gratis = ±**25 jam bangun** di 4 vCPU/8 GB, berlaku 90 hari, box dihapus setelah 14 hari idle berturut-turut. Dipilih untuk dibiarkan belum diklaim; jam 90 hari belum jalan.
 
-### Jebakan praktis (dari pengalaman di atas)
-1. **Jam kedaluwarsa mulai saat klaim**, bukan saat kamu siap pakai (You.com 60 hari, AMD ±30 hari, OVHcloud 1 bulan, AceCloud ±7 hari). Klaim saat rencana pakainya sudah jelas.
-2. **Matikan/hancurkan GPU/VM saat idle** — instance mati tapi belum dihancurkan tetap bisa menghabiskan kredit (AMD) atau menagih storage/IP.
-3. **Endpoint gratis kena rate limit/429** (OpenRouter, Vaaya, Groq) — bangun fallback antarpenyedia.
-4. **Jangan deposit/top-up hanya demi redeem kupon** yang belum tentu berhasil (kasus kupon Daytona).
-5. **Angka di akun pribadi bisa beda dari pricing publik** (Tavily 1.500 vs 1.000) — untuk repo publik tulis angka resmi.
 
 ---
 
