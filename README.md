@@ -24,7 +24,7 @@ Free AI subscriptions, compute credits, and API keys, verified against official 
 15. **Azure for Students** — $100 credit, 12 months, no card, school email verification, renewable yearly. [Claim](https://azure.microsoft.com/en-gb/free/students)
 16. **Kaggle** — ~30 free GPU hours/week (2× T4), phone verification. [Details](https://www.kaggle.com/docs/efficient-gpu-usage)
 17. **Deepgram** — $200 speech API credit, no card. [Claim](https://deepgram.com/pricing)
-18. **AceCloud** — ~$200 free credits for new users, no card, identity verification required, expires in about 7 days. [Claim](https://acecloud.ai/)
+18. **AceCloud** — ~$200 free credits for new users, usable on cloud GPUs up to H200, no card, identity verification required, expires in about 7 days. [Claim](https://acecloud.ai/)
 19. **box by Simular** — 5,000 credits (~25 awake hours) for a cloud Linux desktop for agents, valid 90 days. [Claim](https://box.simular.ai/)
 
 ## Models & APIs
