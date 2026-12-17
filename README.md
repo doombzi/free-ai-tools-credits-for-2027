@@ -1,213 +1,212 @@
 # Awesome Free AI Credits 2027 🎁
 
-Bekal persiapan 2027 buat nyari gratisan AI: langganan, kredit compute/VM, dan API key gratis — **semuanya diverifikasi ke halaman resmi penyedia per 18 Desember 2026**, bukan asal nyalin postingan roundup.
+A field guide to free AI subscriptions, compute/VM credits, and API keys heading into 2027 — **every entry verified against the provider's official pages as of December 18, 2026**, not copied from roundup posts.
 
-Fokusnya realistis untuk orang Indonesia: mana yang bisa dikejar, mana yang khusus mahasiswa negara lain, apa syaratnya, dan apa yang harus disiapkan dari sekarang.
+It covers what each offer actually gives you, who is eligible, what you need to claim it, and what to prepare in advance so you qualify when programs open.
 
-> ⚠️ Syarat dan angka bisa berubah kapan saja. "Tidak ditemukan batasan negara" bukan jaminan akun pasti diterima. Selalu cek halaman resmi sebelum daftar, dan jangan pernah memalsukan status mahasiswa/maintainer.
+> ⚠️ Terms and numbers can change at any time. "No country restriction found" is not a guarantee of acceptance. Always check the official page before signing up, and never misrepresent student or maintainer status.
 
-Detail verifikasi per item ada di [RESEARCH.md](RESEARCH.md).
+Per-item verification notes are in [RESEARCH.md](RESEARCH.md).
 
-## Ringkasan cepat
+## Quick summary
 
-| Status | Program |
+| Status | Programs |
 |---|---|
-| ✅ Bisa dikejar dari Indonesia | GitHub Copilot Free · Cloudflare Workers AI · Vaaya · OpenRouter `:free` · Tavily · Gemini API Free · Groq Free · Daytona · You.com · AMD Developer Cloud (review) · Modal Starter (GPU perlu kartu) · Google Cloud Conversational Agents · OVHcloud Asia · ChatGPT Pro untuk maintainer OSS (selektif) · Google AI **Plus** 1 tahun untuk mahasiswa |
-| ❌ Tidak bisa dari Indonesia | Codex $100 (mahasiswa AS/Kanada) · ElevenLabs mahasiswa (AS/Kanada/EU27/Inggris/Australia) · v0 mahasiswa (15 sekolah tertentu) · Google AI **Pro** gratis 12 bulan (di Indonesia yang gratis AI Plus, Pro cuma diskon) |
-| ⚠️ Hati-hati klaimnya | Google Cloud "$1.600" itu khusus Conversational Agents · Daytona $200 terbagi dua tahap · OVHcloud cuma 1 bulan · Vercel voice gratis berakhir 31 Des 2026 · Groq limit cek di console |
+| ✅ Open to most developers | GitHub Copilot Free · Cloudflare Workers AI · Vaaya · OpenRouter `:free` · Tavily · Gemini API Free · Groq Free · Daytona · You.com · AMD Developer Cloud (review) · Modal Starter (card required for GPU) · Google Cloud Conversational Agents · OVHcloud · ChatGPT Pro for OSS maintainers (selective) · Google AI student offer (plan varies by country) |
+| ❌ Region- or school-restricted | Codex $100 (US/Canada students only) · ElevenLabs students (US, Canada, EU27, UK, Australia) · v0 students (15 listed schools) · Google AI **Pro** free for 12 months (US offer; many other countries get AI **Plus** instead) |
+| ⚠️ Read the fine print | Google Cloud "$1,600" is Conversational Agents only · Daytona $200 is split into two steps · OVHcloud credit lasts 1 month · Vercel free voice ends Dec 31, 2026 · Groq limits must be checked in your console |
 
 ---
 
-## A. Langganan
+## A. Subscriptions
 
-### 1. ChatGPT Pro 6 bulan — maintainer open source ✅ selektif
-- **Dapat:** 6 bulan ChatGPT Pro termasuk Codex, akses kondisional Codex Security, kemungkinan kredit API. OpenAI berdiskresi penuh.
-- **Syarat:** core maintainer proyek publik yang banyak dipakai; aplikasi berisi info diri, repo, dan peran maintainer; bisa diminta verifikasi. Tidak ada ambang bintang resmi, tidak ada pengecualian Indonesia.
-- **Siapkan:** repo publik yang benar-benar dipakai orang + riwayat maintainer yang bisa diverifikasi.
+### 1. ChatGPT Pro for 6 months — open-source maintainers ✅ selective
+- **You get:** 6 months of ChatGPT Pro including Codex, conditional Codex Security access, and possible API credits. Selection is entirely at OpenAI's discretion.
+- **Requirements:** core maintainer of a widely used public project; application with your details, repository, and maintainer role; identity/affiliation verification may be requested. No official star threshold and no stated country exclusion.
+- **Prepare:** a public repo people actually use, plus a verifiable maintainer history.
 - 🔗 https://openai.com/form/codex-for-oss/
 
-### 2. Google AI untuk mahasiswa — ⚠️ di Indonesia AI Plus, bukan Pro
-- **Dapat:** halaman Indonesia menawarkan **Google AI Plus gratis 1 tahun**; AI Pro + YouTube Premium hanya diskon hingga 70%. Klaim "AI Pro gratis 12 bulan" berlaku di halaman AS.
-- **Syarat:** mahasiswa penuh waktu institusi terakreditasi, akun Google pribadi, verifikasi **SheerID**, profil Google Payments valid. Verifikasi ulang tiap tahun, maks 4 tahun.
-- **Catatan:** setelah masa gratis bisa auto-renew berbayar — pasang pengingat buat batalkan.
-- 🔗 https://one.google.com/intl/id_id/about/google-ai-plans/
+### 2. Google AI for students — ⚠️ plan varies by country
+- **You get:** the US offer is Google AI **Pro** free for 1 year. In many other countries the free year is Google AI **Plus**, with AI Pro + YouTube Premium discounted by up to 70% instead. Check your country's page before assuming Pro.
+- **Requirements:** full-time student at an accredited institution, personal Google account, **SheerID** student verification, and a valid Google Payments profile. Re-verify yearly, up to 4 years.
+- **Note:** after the free period it can auto-renew into a paid plan — set a reminder to cancel.
+- 🔗 https://one.google.com/offer/freetrial
 
-### 3. X Ultra / Grok 1 tahun — Campus Lead ⚠️
-- **Dapat:** 1 tahun X Ultra, perjalanan kick-off ke San Francisco ditanggung, swag, reimbursement 1 hackathon, akses awal fitur.
-- **Syarat:** terpilih sebagai Campus Lead, komitmen **5 jam/minggu** (workshop, acara, hackathon). Kelayakan mahasiswa Indonesia belum terverifikasi.
-- **Jadwal:** aplikasi kohort Spring 2027 dibuka 14 Des – 5 Jan; program dua kali setahun.
+### 3. X Ultra / Grok for 1 year — Campus Leads ⚠️
+- **You get:** 1 year of X Ultra, a covered kick-off trip to San Francisco, swag, reimbursement for one hackathon, and early feature access.
+- **Requirements:** selected as a Campus Lead, with a **5 hours/week** commitment (workshops, events, hackathons). Country/university eligibility is not detailed on the official page.
+- **Schedule:** Spring 2027 cohort applications run Dec 14 – Jan 5; the program runs twice a year.
 - 🔗 https://grok.com/campus-leads
 
-### 4. ElevenLabs Creator 3 bulan — mahasiswa ❌
-- Hanya mahasiswa 18+ di AS, Kanada, EU27, Inggris, Australia. Indonesia belum termasuk.
+### 4. ElevenLabs Creator for 3 months — students ❌ region-restricted
+- Students 18+ in the US, Canada, EU27, UK, and Australia only; other countries are listed as coming later.
 - 🔗 https://elevenlabs.io/students
 
-### 5. v0 1 tahun — mahasiswa ❌
-- Hanya mahasiswa di 15 sekolah aktif tertentu (terutama AS + Waterloo). Tidak ada institusi Indonesia.
+### 5. v0 for 1 year — students ❌ school-restricted
+- Only students at 15 listed active schools (mostly US, plus University of Waterloo).
 - 🔗 https://v0.app/students
 
 ---
 
-## B. Kredit & Compute / VM
+## B. Credits & Compute / VMs
 
-### 6. Google Cloud $1.600 — Conversational Agents ⚠️
-- **Dapat:** bukan kredit umum — **$600 Flows + $1.000 Playbooks** khusus Conversational Agents, berlaku 12 bulan sejak aktivasi.
-- **Syarat:** pengguna baru Conversational Agents, akun Google Cloud + billing (metode pembayaran bisa diminta verifikasi).
+### 6. Google Cloud $1,600 — Conversational Agents ⚠️
+- **You get:** not general cloud credit — **$600 for Flows + $1,000 for Playbooks**, specific to Conversational Agents, valid 12 months from activation.
+- **Requirements:** new Conversational Agents user, Google Cloud account with billing (a payment method may be requested for verification).
 - 🔗 https://cloud.google.com/products/conversational-agents/pricing
 
 ### 7. Daytona $200 ✅
-- **Dapat:** hingga $200 sekali saja — **$100 setelah verifikasi email + $100 setelah tambah kartu**. Kredit untuk tarif non-GPU.
-- **Syarat:** akun/organisasi personal, tanpa review. Kedaluwarsa cek di wallet.
+- **You get:** up to $200 one-time — **$100 after email verification + $100 after adding a card**. Credits apply to non-GPU rates.
+- **Requirements:** personal account/organization, no manual review. Check expiry in the wallet.
 - 🔗 https://www.daytona.com/pricing
 
-### 8. OVHcloud $200 (Asia) ⚠️
-- **Dapat:** $200 proyek Public Cloud pertama, bisa untuk AI Endpoints/API. Bukan free tier API terpisah.
-- **Syarat:** belum pernah membuat proyek Public Cloud, metode pembayaran valid, aktifkan voucher saat buat proyek pertama.
-- **Masa berlaku:** cuma **1 bulan**; setelah habis pemakaian ditagih otomatis.
+### 8. OVHcloud $200 (Asia market) ⚠️
+- **You get:** $200 toward your first Public Cloud project, usable for AI Endpoints/API. It is not a separate API free tier.
+- **Requirements:** no previous Public Cloud project, a valid payment method, and voucher activation when creating the first project.
+- **Validity:** only **1 month**; usage is billed automatically after the credit runs out.
 - 🔗 https://www.ovhcloud.com/asia/lp/find-your-gpu/
 
-### 9. AMD $100 kredit GPU ✅ lewat review
-- **Dapat:** $100 AMD Developer Cloud, GPU Instinct MI300X ±50 jam.
-- **Syarat:** gabung AMD AI Developer Program, lengkapi profil, ajukan Request Cloud Credits (afiliasi, tujuan, profil GitHub/LinkedIn). Review 2–3 hari kerja.
-- **Masa berlaku:** **30 hari** sejak diterbitkan; instance mati tapi belum dihancurkan tetap makan kredit.
+### 9. AMD $100 GPU credit ✅ by review
+- **You get:** $100 of AMD Developer Cloud credit, roughly 50 hours on an Instinct MI300X GPU.
+- **Requirements:** join the AMD AI Developer Program, complete your profile, and submit a Request Cloud Credits application (affiliation, purpose, GitHub/LinkedIn profile). Review typically takes 2–3 business days.
+- **Validity:** **30 days** from issue; a stopped-but-not-destroyed instance still consumes credit.
 - 🔗 https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html
 
-### 10. You.com $100 kredit API ✅
-- **Dapat:** $10 saat signup + $90 setelah verifikasi akun, tanpa kartu. Setara ±20.000 pencarian di tarif $5/1.000. Ada profil MCP gratis 100 query/hari.
-- **Masa berlaku:** **60 hari**, tidak diperbarui otomatis.
+### 10. You.com $100 API credit ✅
+- **You get:** $10 at signup + $90 after account verification, no card required. At $5 per 1,000 Web Search calls that is roughly 20,000 searches. A free MCP profile with 100 queries/day also exists.
+- **Validity:** **60 days**, no automatic renewal.
 - 🔗 https://about.you.com/pricing
 
-### 11. Codex $100 — mahasiswa AS/Kanada ❌
-- Kredit ChatGPT $100 untuk Codex (bukan kredit API), khusus mahasiswa yang kuliah dan berdomisili di AS/Kanada.
+### 11. Codex $100 — US/Canada students ❌
+- $100 of ChatGPT credit for Codex (not API credit), only for students enrolled at and residing in the US or Canada.
 - 🔗 https://developers.openai.com/community/students
 
-### 12. Modal $30/bulan ⚠️
-- **Dapat:** paket Starter $0 + kredit compute $30/bulan untuk Functions & Sandboxes.
-- **Syarat:** akun Modal; **GPU wajib metode pembayaran valid**. Kredit tidak berlaku untuk Model APIs. Pasang workspace budget.
+### 12. Modal $30/month ⚠️
+- **You get:** $0 Starter plan plus $30/month of compute credit for Functions & Sandboxes.
+- **Requirements:** a Modal account; **GPU use requires a valid payment method on file**. Credit does not cover Model APIs. Set a workspace budget.
 - 🔗 https://modal.com/pricing
 
 ---
 
-## C. Model & API Key Gratis
+## C. Free Models & API Keys
 
 ### 13. GitHub Copilot Free ✅
-- **Dapat:** 2.000 completion/bulan + jatah AI Credits untuk Chat/agent, model via auto selection.
-- **Syarat:** cukup akun GitHub, tanpa pembayaran.
+- **You get:** 2,000 completions/month plus a monthly AI Credits allowance for Chat/agent use, with auto model selection.
+- **Requirements:** just a GitHub account, no payment.
 - 🔗 https://docs.github.com/en/copilot/get-started/plans
 
-### 14. Vaaya 200.000 token/hari ✅
-- **Dapat:** API kompatibel OpenAI, 200 ribu token/hari, 30 request/menit, 4 model terbuka + bonus TTS/transkripsi.
-- **Syarat:** login + hubungkan GitHub; **akun GitHub minimal berumur 90 hari**, satu key per akun, tanpa kartu.
-- **Reset:** 01.30 WIB, tidak bisa ditabung.
+### 14. Vaaya 200,000 tokens/day ✅
+- **You get:** an OpenAI-compatible API with 200,000 tokens/day, 30 requests/minute, 4 open models, plus bonus TTS/transcription.
+- **Requirements:** sign in and connect GitHub; **GitHub account at least 90 days old**, one key per account, no card.
+- **Reset:** midnight IST (18:30 UTC), no rollover.
 - 🔗 https://vaaya.ai/free-llm-api
 
-### 15. Cloudflare Workers AI 10.000 Neuron/hari ✅
-- **Dapat:** alokasi gratis harian untuk semua akun; Neuron = satuan compute GPU, konsumsi beda per model.
-- **Syarat:** akun Cloudflare + API token. Di Free, kelebihan kuota = error, bukan ditagih.
-- **Reset:** 07.00 WIB.
+### 15. Cloudflare Workers AI 10,000 Neurons/day ✅
+- **You get:** a daily free allocation on every account; a Neuron is a unit of GPU compute, and consumption varies by model.
+- **Requirements:** a Cloudflare account and API token. On the Free plan, exceeding the allocation errors out instead of billing you.
+- **Reset:** 00:00 UTC daily.
 - 🔗 https://developers.cloudflare.com/workers-ai/platform/pricing/
 
-### 16. OpenRouter model `:free` ⚠️
-- **Dapat:** model gratis $0, limit 20 request/menit + **50 request/hari**; naik 1.000/hari setelah pernah beli kredit $10. Request gagal ikut dihitung.
-- **Syarat:** akun + API key.
+### 16. OpenRouter `:free` models ⚠️
+- **You get:** $0 models limited to 20 requests/minute and **50 requests/day**, rising to 1,000/day after ever purchasing $10 of credit. Failed requests still count.
+- **Requirements:** an account and API key.
 - 🔗 https://openrouter.ai/collections/free-models
 
-### 17. Tavily 1.000 kredit/bulan ⚠️
-- **Dapat:** paket Researcher gratis 1.000 kredit API/bulan (pencarian dasar 1 kredit), tanpa kartu.
-- **Reset:** tanggal 1 tiap bulan.
+### 17. Tavily 1,000 credits/month ⚠️
+- **You get:** the free Researcher plan with 1,000 API credits/month (a basic search costs 1 credit), no card required.
+- **Reset:** on the 1st of each month.
 - 🔗 https://www.tavily.com/pricing
 
-### 18. Vercel voice gratis ⚠️ berakhir 31 Des 2026
-- Hanya Fish Audio S3 Pro (TTS) + Transcribe 2 Pro (STT) via AI Gateway sampai 31 Desember 2026. Bukan bekal 2027, jangan tulis "unlimited".
+### 18. Vercel free voice ⚠️ ends Dec 31, 2026
+- Only Fish Audio S3 Pro (TTS) and Transcribe 2 Pro (STT) via AI Gateway, free until December 31, 2026. Not a 2027 benefit, and not "unlimited".
 - 🔗 https://vercel.com/docs/ai-gateway/pricing
 
-### 19. Gemini API Free ✅ Indonesia eksplisit
-- **Dapat:** akses terbatas model tertentu + Google AI Studio, cukup akun Google + API key.
-- **Peringatan:** konten Free Tier bisa dipakai Google untuk peningkatan produk — jangan kirim data sensitif.
+### 19. Gemini API Free ✅
+- **You get:** limited access to select models plus Google AI Studio, with just a Google account and API key. Supported regions are listed officially.
+- **Warning:** Free Tier content may be used by Google to improve its products — do not send sensitive data.
 - 🔗 https://ai.google.dev/gemini-api/docs/pricing
 
 ### 20. Groq Free tier ⚠️
-- Ada tier gratis tanpa kartu, tapi angka limit resmi ambigu — cek halaman Limits di console akunmu, jangan percaya angka dari postingan.
+- A no-card free tier exists, but the published limit figures are ambiguous — check the Limits page in your own console rather than trusting roundup numbers.
 - 🔗 https://console.groq.com/docs/rate-limits
 
 ---
 
-## D. Pengalaman pribadi: yang sudah kami dapat
+## D. First-hand notes: what we actually obtained
 
-Dari pengalaman langsung Desember 2026, bukan klaim marketing.
+From direct experience in December 2026, not marketing claims.
 
-### ✅ Sudah terbukti / diperoleh
-- **Daytona** — $200 kredit gratis sudah masuk wallet. Kupon publik $100 `THEO_DAYTONA_100` / `HACKERNEWS` gagal redeem ("Billing is still being set up") — belum terkonfirmasi. Jangan deposit cuma demi kupon.
-- **You.com** — API key terhubung; teramati $100 kredit Search/Research + $5 Inference Router, auto top-up mati, berlaku 60 hari.
-- **Tavily** — API key terhubung; plan limit teramati 1.500 kredit di akun ini (pricing publik 1.000 — tulis angka resmi).
-- **NVIDIA NIM** (build.nvidia.com) — API key model gratis, 33 model terakses, test berhasil.
-- **OpenRouter** — 13 model `:free`, test $0 berhasil; endpoint gratis sering 429, siapkan fallback.
-- **DeepLearning.AI Pro 1 bulan** — benefit "earned" dari program AMD.
-- **Zoho Mail Free + subdomain is-a.dev** — email bisnis untuk aplikasi program, sedang disiapkan.
+### ✅ Obtained and working
+- **Daytona** — $200 of free credit landed in the wallet. Public $100 coupon codes `THEO_DAYTONA_100` / `HACKERNEWS` failed to redeem ("Billing is still being set up") and remain unconfirmed. Do not deposit just to chase a coupon.
+- **You.com** — API key connected; observed $100 of Search/Research credit plus $5 of Inference Router credit, auto top-up off, 60-day validity.
+- **Tavily** — API key connected; the account shows a 1,500-credit plan limit (public pricing says 1,000 — quote the official figure).
+- **NVIDIA NIM** (build.nvidia.com) — free model API key, 33 models accessible, test calls succeeded.
+- **OpenRouter** — 13 `:free` models visible, $0 test succeeded; free endpoints often return 429, so build a fallback.
+- **DeepLearning.AI Pro for 1 month** — shown as an earned benefit in the AMD program.
+- **Zoho Mail Free + a free is-a.dev subdomain** — business email for program applications, setup in progress.
 
-### ⏳ Menunggu
-- **AMD $100** — benefit kebuka, form klaim terkirim tapi halaman blank tanpa konfirmasi; belum jadi saldo. Jangan jadwalkan pemakaian sebelum saldo masuk.
+### ⏳ Pending
+- **AMD $100** — the benefit is unlocked and the claim form was submitted, but the page went blank with no confirmation; it is not yet a granted balance. Do not schedule usage until the balance actually arrives.
 
-### 📌 Sudah dicek, belum diklaim
-- **AceCloud** — iklan ±$200, tapi kredit gratis kemungkinan cuma **7 hari** + KYC (Sumsub luar India). Siapkan rencana seminggu sebelum KYC.
-- **box.simular.ai** — 5.000 kredit = ±25 jam bangun di 4 vCPU/8 GB, berlaku 90 hari, dihapus setelah 14 hari idle. Sengaja belum diklaim biar jamnya belum jalan.
-
+### 📌 Checked, not yet claimed
+- **AceCloud** — advertises roughly $200, but free credit likely lasts only **7 days** and requires KYC (Sumsub outside India). Plan the week of usage before doing KYC.
+- **box.simular.ai** — 5,000 credits ≈ 25 awake hours on 4 vCPU / 8 GB, valid 90 days, deleted after 14 consecutive idle days. Deliberately left unclaimed so the 90-day clock has not started.
 
 ---
 
-## E. Checklist persiapan 2027
+## E. 2027 preparation checklist
 
 ### GitHub & open source
-- [ ] Profil GitHub rapi: bio, website, lokasi, profile README, repo unggulan di-pin
-- [ ] Bangun/kontribusi proyek publik yang dipakai orang (program maintainer OpenAI)
-- [ ] Jaga akun GitHub aktif & berumur ≥90 hari (syarat Vaaya)
-- [ ] Aktifkan Copilot Free sebagai baseline
+- [ ] A polished GitHub profile: bio, website, location, profile README, pinned flagship repos
+- [ ] Build or contribute to public projects people actually use (OpenAI/Anthropic maintainer programs)
+- [ ] Keep your GitHub account active and at least 90 days old (Vaaya requirement)
+- [ ] Enable Copilot Free as a baseline
 
-### Mahasiswa (kalau memang mahasiswa)
-- [ ] Email kampus + dokumen untuk verifikasi SheerID, akun Google pribadi
-- [ ] Profil Google Payments siap, pengingat anti auto-renew
-- [ ] Skip program yang tertutup untuk Indonesia (Codex, ElevenLabs, v0)
-- [ ] Campus Lead Grok: bukti aktivitas komunitas + komitmen 5 jam/minggu, pantau jendela aplikasi
+### Students (if you are one)
+- [ ] University email and documents ready for SheerID verification, personal Google account
+- [ ] Google Payments profile ready, with a reminder against auto-renewal
+- [ ] Skip programs closed to your country/school (Codex, ElevenLabs, v0) unless you study at a listed institution
+- [ ] Grok Campus Lead: evidence of campus community activity, 5 hours/week commitment, watch the application window
 
-### Identitas & email bisnis
-- [ ] Domain/subdomain + email bisnis sendiri (pola is-a.dev + Zoho Mail Free)
-- [ ] Profil publik konsisten: GitHub, LinkedIn, X satu handle
-- [ ] Dokumen identitas siap untuk KYC penyedia resmi yang benar-benar akan dipakai
+### Identity & business email
+- [ ] Your own domain/subdomain and business email (e.g. is-a.dev + Zoho Mail Free)
+- [ ] Consistent public profiles: GitHub, LinkedIn, and X under one handle
+- [ ] Identity documents ready for KYC with official providers you genuinely plan to use
 
-### Pembayaran & manajemen kredit
-- [ ] Kartu siap untuk yang "gratis tapi butuh kartu" (Daytona, Modal, OVHcloud, Google AI)
-- [ ] Budget/alert terpasang, auto top-up mati
-- [ ] Catatan per kredit: penyedia, jumlah, tanggal klaim, tanggal hangus, syarat perpanjangan
-- [ ] Aplikasi dirancang dengan rate limit + fallback sejak awal
-
----
-
-## F. Bonus: temuan tambahan via Tavily
-
-Dicari pakai Tavily (3 pencarian, 3 kredit), lalu yang masuk daftar utama diverifikasi lagi ke halaman resmi:
-
-### ✅ Terverifikasi resmi
-- **Deepgram $200** — kredit API suara (speech-to-text/TTS/voice agent) untuk akun baru, tanpa kartu, pricing resmi bilang tidak kedaluwarsa (docs menyebut kredit promo 1 tahun — anggap 1 tahun biar aman). Setara ±43.000 menit transkripsi Nova-3. 🔗 https://deepgram.com/pricing
-- **Azure for Students $100** — mahasiswa penuh waktu 18+ institusi terakreditasi, verifikasi email kampus, **tanpa kartu**, berlaku 12 bulan, bisa perpanjang tiap tahun selama mahasiswa, tersedia di 140+ negara. 🔗 https://azure.microsoft.com/en-gb/free/students
-- **Claude for Open Source** — 6 bulan Claude Ultra ($200/bulan) untuk maintainer/kontributor yang lolos salah satu dari 5 jalur (500+ dependent repos, 100+ dependent packages, 200 ribu+ download/bulan, core contributor proyek fondasi/bahasa, 100+ PR merged di repo orang lain dalam 12 bulan, 20+ kontributor luar, atau OpenSSF criticality ≥0,4). Syarat umum: akun GitHub ≥2 tahun, aktivitas publik 90 hari terakhir, lisensi OSI. Kuota 10.000 penerima, aktivasi maks 90 hari. 🔗 https://www.anthropic.com/claude-for-oss-terms
-- **Kaggle GPU gratis** — kuota ±30 jam GPU/minggu (2× T4), reset mingguan, sesi maks 12 jam, perlu verifikasi nomor HP. 🔗 https://www.kaggle.com/docs/efficient-gpu-usage
-- **Copilot Pro gratis** — untuk mahasiswa/guru terverifikasi GitHub Education dan maintainer repo open source populer; kelayakan dievaluasi ulang tiap bulan. 🔗 https://docs.github.com/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/getting-free-access-to-copilot-as-a-student-teacher-or-maintainer
-
-### 🔎 Kandidat dari Tavily — belum diverifikasi resmi, cek dulu sebelum klaim
-- AssemblyAI $50 kredit transkripsi tanpa kartu; program startup kredit 12 bulan
-- NVIDIA Inception — program startup gratis, pintu ke kredit cloud/GPU partner (perlu perusahaan <10 tahun + website)
-- Oracle Cloud Always Free + trial $300; AWS Free Plan $100 + $100; Azure free account $200/30 hari; Google Cloud trial $300 — umumnya butuh kartu verifikasi
-- Lightning AI, Anyscale $100, Hugging Face ZeroGPU — GPU gratis terbatas
-- RunPod startup $1.000 GPU, Lambda via Inception $1.000, OVHcloud startup €10–100 ribu — program aplikasi startup
-- GitHub Student Developer Pack — paket benefit mahasiswa terverifikasi
-- E2B $100, Pinecone trial $300 — kredit developer tools
+### Payments & credit management
+- [ ] A card ready for "free but card required" offers (Daytona, Modal, OVHcloud, Google AI)
+- [ ] Budgets/alerts set, auto top-up off
+- [ ] A simple ledger per credit: provider, amount, claim date, expiry date, renewal terms
+- [ ] Applications designed with rate limits and fallbacks from day one
 
 ---
 
-## Kontribusi
+## F. Bonus: extra finds via Tavily
 
-Nemu gratisan baru atau syarat berubah? Buka issue/PR dengan **link halaman resmi** dan tanggal kamu mengeceknya. Klaim tanpa sumber resmi tidak akan dimerge.
+Found with Tavily search (3 queries, 3 credits), then re-verified against official pages before joining the main list:
+
+### ✅ Verified on official pages
+- **Deepgram $200** — speech API credit (speech-to-text/TTS/voice agent) for new accounts, no card; official pricing says it does not expire (docs mention 1 year for promotional credit — assume 1 year to be safe). Roughly 43,000 minutes of Nova-3 transcription. 🔗 https://deepgram.com/pricing
+- **Azure for Students $100** — full-time students 18+ at accredited institutions, verified by university email, **no card**, valid 12 months, renewable yearly while enrolled, available in 140+ countries. 🔗 https://azure.microsoft.com/en-gb/free/students
+- **Claude for Open Source** — 6 months of Claude Ultra ($200/month) for maintainers/contributors who clear one of five bars (500+ dependent repos, 100+ dependent packages, 200,000+ monthly downloads, core contributor to a foundation/language project, 100+ merged PRs into other people's repos in 12 months, 20+ outside contributors, or an OpenSSF criticality score of 0.4+). General requirements: GitHub account at least 2 years old, public activity in the last 90 days, OSI-licensed project. Capped at 10,000 recipients; activate within 90 days. 🔗 https://www.anthropic.com/claude-for-oss-terms
+- **Kaggle free GPU** — roughly 30 GPU hours/week (2× T4), weekly reset, 12-hour session cap, phone verification required. 🔗 https://www.kaggle.com/docs/efficient-gpu-usage
+- **Copilot Pro for free** — for verified students/teachers via GitHub Education and maintainers of popular open-source repos; eligibility is re-evaluated monthly. 🔗 https://docs.github.com/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/getting-free-access-to-copilot-as-a-student-teacher-or-maintainer
+
+### 🔎 Tavily candidates — not yet verified on official pages, check before claiming
+- AssemblyAI $50 transcription credit with no card; 12-month startup credit program
+- NVIDIA Inception — free startup program and a door to partner cloud/GPU credits (company under 10 years old plus a website)
+- Oracle Cloud Always Free + $300 trial; AWS Free Plan $100 + $100; Azure free account $200/30 days; Google Cloud $300 trial — usually a verification card is required
+- Lightning AI, Anyscale $100, Hugging Face ZeroGPU — limited free GPU
+- RunPod startup $1,000 GPU, Lambda via Inception $1,000, OVHcloud startup €10k–100k — startup application programs
+- GitHub Student Developer Pack — verified-student benefit bundle
+- E2B $100, Pinecone $300 trial — developer-tool credits
+
+---
+
+## Contributing
+
+Found a new free offer, or have terms changed? Open an issue or PR with a **link to the official page** and the date you checked it. Claims without an official source will not be merged.
 
 ## Disclaimer
 
-Repo ini rangkuman informasi publik per 18 Desember 2026 untuk tujuan edukasi. Bukan afiliasi penyedia mana pun. Keputusan daftar/klaim dan risiko tagihan ada di tangan masing-masing — baca syarat resmi sebelum memasukkan metode pembayaran.
+This repo summarizes public information as of December 18, 2026 for educational purposes. It is not affiliated with any provider. Signing up, claiming, and any billing risk are your own responsibility — read the official terms before entering a payment method.
