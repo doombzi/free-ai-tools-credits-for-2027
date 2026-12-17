@@ -46,10 +46,6 @@ Free AI subscriptions, compute credits, and API keys, verified against official 
 - GitHub Student Developer Pack — verified student benefits
 - E2B, Pinecone — developer tool credits
 
-## First-hand notes
-
-Obtained: Daytona $200 · You.com $100 + $5 · Tavily API key · NVIDIA NIM free models · OpenRouter `:free` models · DeepLearning.AI Pro 1 month. Pending: AMD $100 claim. Not claimed: AceCloud ~$200 · box.simular.ai 5,000 credits.
-
 ## Prepare for 2027
 
 GitHub profile with a real public project, an aged GitHub account, school email if you are a student, your own domain/business email, and a payment method with budgets set for card-required offers. Track each credit's claim and expiry date.
