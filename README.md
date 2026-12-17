@@ -24,17 +24,19 @@ Free AI subscriptions, compute credits, and API keys, verified against official 
 15. **Azure for Students** — $100 credit, 12 months, no card, school email verification, renewable yearly. [Claim](https://azure.microsoft.com/en-gb/free/students)
 16. **Kaggle** — ~30 free GPU hours/week (2× T4), phone verification. [Details](https://www.kaggle.com/docs/efficient-gpu-usage)
 17. **Deepgram** — $200 speech API credit, no card. [Claim](https://deepgram.com/pricing)
+18. **AceCloud** — ~$200 free credits for new users, no card, identity verification required, expires in about 7 days. [Claim](https://acecloud.ai/)
+19. **box by Simular** — 5,000 credits (~25 awake hours) for a cloud Linux desktop for agents, valid 90 days. [Claim](https://box.simular.ai/)
 
 ## Models & APIs
 
-18. **GitHub Copilot Free** — 2,000 completions/month, GitHub account only. [Details](https://docs.github.com/en/copilot/get-started/plans)
-19. **Vaaya** — 200,000 tokens/day, GitHub account 90+ days old, no card. [Claim](https://vaaya.ai/free-llm-api)
-20. **Cloudflare Workers AI** — 10,000 Neurons/day free, resets 00:00 UTC. [Details](https://developers.cloudflare.com/workers-ai/platform/pricing/)
-21. **OpenRouter** — `:free` models, 50 requests/day (1,000/day after a $10 credit purchase). [Details](https://openrouter.ai/collections/free-models)
-22. **Tavily** — 1,000 API credits/month, no card, resets on the 1st. [Claim](https://www.tavily.com/pricing)
-23. **Vercel AI Gateway** — Fish Audio S3 Pro + Transcribe 2 Pro free until Dec 31, 2026. [Details](https://vercel.com/docs/ai-gateway/pricing)
-24. **Gemini API** — free tier for select models, Google account + API key. [Claim](https://ai.google.dev/gemini-api/docs/pricing)
-25. **Groq** — free tier, no card, limits shown in your console. [Details](https://console.groq.com/docs/rate-limits)
+20. **GitHub Copilot Free** — 2,000 completions/month, GitHub account only. [Details](https://docs.github.com/en/copilot/get-started/plans)
+21. **Vaaya** — 200,000 tokens/day, GitHub account 90+ days old, no card. [Claim](https://vaaya.ai/free-llm-api)
+22. **Cloudflare Workers AI** — 10,000 Neurons/day free, resets 00:00 UTC. [Details](https://developers.cloudflare.com/workers-ai/platform/pricing/)
+23. **OpenRouter** — `:free` models, 50 requests/day (1,000/day after a $10 credit purchase). [Details](https://openrouter.ai/collections/free-models)
+24. **Tavily** — 1,000 API credits/month, no card, resets on the 1st. [Claim](https://www.tavily.com/pricing)
+25. **Vercel AI Gateway** — Fish Audio S3 Pro + Transcribe 2 Pro free until Dec 31, 2026. [Details](https://vercel.com/docs/ai-gateway/pricing)
+26. **Gemini API** — free tier for select models, Google account + API key. [Claim](https://ai.google.dev/gemini-api/docs/pricing)
+27. **Groq** — free tier, no card, limits shown in your console. [Details](https://console.groq.com/docs/rate-limits)
 
 ## More to check
 
