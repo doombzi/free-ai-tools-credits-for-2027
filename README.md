@@ -1,6 +1,6 @@
 # Awesome Free AI Credits 2027
 
-Free AI subscriptions, compute credits, and API keys — verified against official pages on December 18, 2026. Terms change; check the official page before signing up.
+Free AI subscriptions, compute credits, and API keys, verified against official pages on December 18, 2026 — terms change, so check before signing up.
 
 ## Subscriptions
 
@@ -48,20 +48,11 @@ Free AI subscriptions, compute credits, and API keys — verified against offici
 
 ## First-hand notes
 
-Already obtained: Daytona $200 in wallet · You.com $100 + $5 credits · Tavily API key (1,500 credit limit observed) · NVIDIA NIM free models (33 models) · OpenRouter `:free` models · DeepLearning.AI Pro 1 month via AMD.
-
-Pending: AMD $100 — benefit unlocked, claim submitted, balance not yet granted.
-
-Not claimed yet: AceCloud ~$200 (short expiry + KYC) · box.simular.ai 5,000 credits (~25 awake hours, 90 days).
+Obtained: Daytona $200 · You.com $100 + $5 · Tavily API key · NVIDIA NIM free models · OpenRouter `:free` models · DeepLearning.AI Pro 1 month. Pending: AMD $100 claim. Not claimed: AceCloud ~$200 · box.simular.ai 5,000 credits.
 
 ## Prepare for 2027
 
-- GitHub profile + a public project people actually use (maintainer programs)
-- GitHub account older than 90 days, ideally 2+ years (Vaaya, Claude for OSS)
-- School email + student documents (SheerID and similar)
-- Your own domain + business email, consistent public profiles
-- A payment method ready for "free but card required" offers, with budgets/alerts set
-- A simple tracker: provider, amount, claim date, expiry date
+GitHub profile with a real public project, an aged GitHub account, school email if you are a student, your own domain/business email, and a payment method with budgets set for card-required offers. Track each credit's claim and expiry date.
 
 ## Contributing
 
